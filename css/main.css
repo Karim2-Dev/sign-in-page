@@ -1,0 +1,138 @@
+body{
+    min-height:100vh;
+    background: hsl(0, 100%, 74%)  url('../images/bg-intro-desktop.png');
+    font-family: "Poppins", sans-serif;
+}
+h1{
+    color: whitesmoke;
+}
+
+.form .title{
+    background: hsl(248, 32%, 49%);
+}
+.form input::placeholder{
+    font-weight: 500;
+    color:hsl(249, 10%, 26%);
+}
+.form div{
+    transition: 0.3s;
+}
+.form input{
+    border: 1px solid rgb(168, 168, 168);
+    color:hsl(249, 10%, 26%);
+    background: white;
+    font: bold;
+    position: relative;
+    transition: 0.3s;
+}
+.form img{
+    position: absolute;
+    right: 10px;
+    bottom: 45%;
+    z-index: -1;
+}
+.form img.active{
+    z-index: 4;
+}
+.form .btn{
+   background: hsl(154, 59%, 51%);
+   color: white;
+}
+.copywrite{
+    color:hsl(0, 100%, 74%) ;
+    font-size: small;
+}
+/* Start Error Input Style */
+.error{
+    border: 1px solid hsl(0, 100%, 74%) !important;
+    color: hsl(0, 100%, 74%) !important;
+}
+.first-error{
+    position: relative;
+    margin-bottom: 0;
+    margin-bottom: 20px;
+}
+.first-error::after{
+    content: 'First Name Cannot Be Empty';
+    color:hsl(0, 100%, 74%) ;
+    position: absolute;
+    right: 0;
+    top: 78%;
+    margin-top: 4px;
+    font-size: small;
+}
+.first-error img{
+    z-index: 2;
+}
+.last-error{
+    position: relative;
+    margin-bottom: 0;
+    margin-bottom: 20px;
+}
+.last-error::after{
+    content: 'Last Name Cannot Be Empty';
+    color:hsl(0, 100%, 74%) ;
+    position: absolute;
+    right: 0;
+    top: 78%;
+    margin-top: 4px;
+    font-size: small;
+    
+}
+.last-error img{
+    z-index: 2;
+}
+.email-error{
+    position: relative;
+    margin-bottom: 0;
+    margin-bottom: 20px;
+}
+.email-error::after{
+    content: 'Looks like this is not an email';
+    color:hsl(0, 100%, 74%) ;
+    position: absolute;
+    right: 0;
+    top: 78%;
+    margin-top: 4px;
+    font-size: small;
+    
+}
+.email-error img{
+    z-index: 2;
+}
+.password-error{
+    position: relative;
+    margin-bottom: 0;
+    margin-bottom: 20px;
+}
+.password-error::after{
+    content: 'Password cannot be empty';
+    color:hsl(0, 100%, 74%) ;
+    position: absolute;
+    right: 0;
+    top: 78%;
+    margin-top: 4px;
+    font-size: small;
+    
+}
+.password-error img{
+    z-index: 2;
+}
+/* End Erorr Input Style */
+@media(max-width:991px){
+    h1{
+        margin-top: 5rem;
+    }
+    .form .title{
+        margin: 0 15px 1rem 15px;
+    }
+    form{
+        margin: 0 15px;
+        margin-bottom: 2rem;
+    }
+}
+@media((min-width:992px) and (max-width:1023px) ){
+    .form-container{
+        margin: 0 5rem;
+    }
+}
